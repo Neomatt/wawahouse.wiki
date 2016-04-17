@@ -5,12 +5,12 @@ Depuis Symfony 3, le cache, les logs et le bootstrap cache seront disposés dans
 
 Récapitulatif d’arborescence de base :
 
-1. app - les configurations, vues et les assets globales (jquery, boostrap,...);
-2. bin - les scripts de gestion symfony 3;
-3. src - les bundles de votre projet;
-4. var - les logs et le dossier de cache;
-5. vendor - les bundles (vendors) externes;
-6 . web - les fichiers "publics" de votre projet.
+1. **app** - les configurations, vues et les assets globales (jquery, boostrap,...);
+2. **bin** - les scripts de gestion symfony 3;
+3. **src** - les bundles de votre projet;
+4. **var** - les logs et le dossier de cache;
+5. **vendor** - les bundles (vendors) externes;
+6 . **web** - les fichiers "publics" de votre projet.
 
 Nos bundles "essentiels" :+1: 
 Paginator (pagination) : knplabs/knp-paginator-bundle
