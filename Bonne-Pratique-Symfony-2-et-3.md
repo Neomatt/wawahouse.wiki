@@ -13,10 +13,11 @@ Récapitulatif d’arborescence de base :
 6. **web** - les fichiers "publics" de votre projet.
 
 Nos bundles "essentiels" :+1: 
-Paginator (pagination) : knplabs/knp-paginator-bundle
-Breadcrumb (file d'Ariane) : whiteoctober/breadcrumbs-bundle
-Doctrine extensions : stof/doctrine-extensions-bundle
-Fixtures (données d'initialisation) : doctrine/doctrine-fixtures-bundle
+* Paginator (pagination) : knplabs/knp-paginator-bundle
+* Breadcrumb (file d'Ariane) : whiteoctober/breadcrumbs-bundle
+* Doctrine extensions : stof/doctrine-extensions-bundle
+* Fixtures (données d'initialisation) : doctrine/doctrine-fixtures-bundle
+
 Les recommandés :
 
 Seo : sonata-project/seo-bundle
