@@ -10,7 +10,7 @@ Récapitulatif d’arborescence de base :
 3. **src** - les bundles de votre projet;
 4. **var** - les logs et le dossier de cache;
 5. **vendor** - les bundles (vendors) externes;
-6 . **web** - les fichiers "publics" de votre projet.
+6. **web** - les fichiers "publics" de votre projet.
 
 Nos bundles "essentiels" :+1: 
 Paginator (pagination) : knplabs/knp-paginator-bundle
